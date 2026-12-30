@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Friendly</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background-color: #2E7D32;
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        .nav {
+            display: flex;
+            justify-content: center;
+            background-color: #4CAF50;
+            padding: 10px 0;
+        }
+        .nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-align: center;
+        }
+        .nav a:hover {
+            background-color: #45a049;
+        }
+         .nav img {
+            width: 100px;
+            height: 70px;
+            margin: 0 10px;
+        }
+        .content {
+            text-align: center;
+            padding: 20px;
+        }
+        .main-image {
+            width: 50%;
+            height: auto;
+        } 
+         .imageslider{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 20%;
+            width: 60%;
+            height: 450px;
+            background-image: url("plant.jpg");
+            background-size: 100% 100%;
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px; 
+            animation: changeImage 10s linear infinite;
+         }
+         @keyframes changeImage{
+            0%{
+                background-image: url("plant3.jpg");
+            }
+            25%{
+                background-image: url("tracktor1.jpg");
+            }
+            50%{
+                background-image: url("pesticides.jpg");
+            }
+            75%{
+                background-image: url("plant5.jpg");
+            }
+            100%{
+                background-image: url("tracktor.jpg");
+            }
+         }
+         .equip{
+            font-family: Tahoma, Verdana, sans-serif;
+            text-align: center;
+            color: forestgreen;
+         }
+         .tractor-rent{
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            margin: 50px 0;
+         }
+         .tractor{
+            width: 20%;
+            margin: 15px;
+            box-sizing: border-box;
+            float: left;
+            text-align: center;
+             border-radius: 20px; 
+            cursor: pointer;
+            padding-top: 10px;
+            box-shadow: 0 14px 28px rgba(0,0,0,0.25),0 10px 10px rgba(0,0,0,0.22);
+            transition: .4s;
+            background: #f2f2f2;
+         }
+         .tractor:hover{
+            box-shadow: 0 3px 6px rgba(0,0,0,0.16),0 3px 6px rgba(0,0,0,0.23);
+            transform: translate(0px, -8px);
+         }
+         
+         img{
+            width: 200px;
+            height: 200px;
+            text-align: center;
+            margin: 0 auto;
+            display: black;
+         }
+         p{
+            text-align: center;
+            color: #b2bec3;
+            padding-top: 0 8px;
+         }
+         h6{
+            font-size: 26px;
+            text-align: center;
+            color: #222f3e;
+            margin: 0;
+
+         }
+         button{
+            text-align: center;
+            font-size: 24px;
+            color: #fff;
+            width: 100%;
+            padding: 15px;
+            border: 0;
+            outline: none;
+            cursor: pointer;
+            margin-top: 5px;
+            border-bottom-right-radius: 20px;
+            border-bottom-left-radius: 20px; 
+         }
+         .buy-1{
+            background: #0b0b0b;
+         } 
+         
+
+
+         .footer{
+            background-color: #2E7D32;
+            color: white;
+            text-align: center;
+            padding: 2px 0;
+         }
+         .footer p{
+            margin:5px 0;
+         }
+         .social-icons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 10%;
+            margin-left: 600px;
+            gap: 5px;
+         }
+         h3{
+           font-style: monospace; 
+         }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Farmer Friendly</h1>
+    </div>
+    <div class="nav">
+        <a href="#home">HOME</a>
+        <a href="#aboutus">ABOUT US</a>
+        <a href="#purchase">PURCHASE</a>
+        <a href="#contactus">CONTACT US</a>
+        <img src="farmerlogo-removebg-preview.png">
+    </div>
+    <div class="imageslider"></div>
+
+      <!-- rent the eqyipments  -->
+
+    <div id="purchase">
+        <h2 class="equip">Required EQUIPMENTS at the best Price</h2>
+                         <!-- tracktors -->
+        <div>
+        <h3 style="text-align: center;">Farm TRACTORS For Rent</h3>
+        <div class="tractor-rent">
+
+        <div class="tractor" >
+            <img src="tractor-rent1-removebg-preview.png" alt="tracktor">
+            <p>Boosting efficiency in farming operations</p>
+            <h6>$1000/h</h6>
+            <button class="buy-1">RENT</button>
+        </div>
+
+        <div class="tractor">
+            <img src="tractor-rent3-removebg-preview.png" alt="tracktor">
+            <p>Versatility for a wide range of task</p>
+            <h6>$1000/h</h6>
+            <button class="buy-1">RENT</button>
+        </div>
+
+        <div class="tractor">
+            <img src="tractor-rent2-removebg-preview.png" alt="tracktor">
+            <p>Enhancing productivity and increasing crop yield</p>
+            <h6>$1000/h</h6>
+            <button class="buy-1">RENT</button>
+        </div>
+
+        <div class="tractor">
+            <img src="tractor-rent4.webp" alt="tracktor">
+            <p>Durability and long term reliability</p>
+            <h6>$1500/h</h6>
+            <button class="buy-1">RENT</button>
+        </div>
+    </div>
+        </div>
+                               <!-- sprayers -->
+        <div>
+            <h3 class="spray" style="text-align: center;">Farm SPRAYERS For Rent</h3>
+            <div class="tractor-rent">
+
+            <div class="tractor">
+                <img src="sprayer-rent-removebg-preview.png" alt="spray">
+                <p>To control insectc,mites,fungous and bacterial diseases of plants</p>
+                <h6>$150/day</h6>
+                <button class="buy-1">RENT</button>
+            </div>
+            <div class="tractor">
+                <img src="sprayer2-rent-removebg-preview.png" alt="spray">
+                <p>To control insectc,mites,fungous and bacterial diseases of plants</p>
+                <h6>$100/day</h6>
+                <button class="buy-1">RENT</button>
+            </div>
+            <div class="tractor">
+                <img src="sprayer3-rent-removebg-preview.png" alt="spray">
+                <p>To control insectc,mites,fungous and bacterial diseases of plants</p>
+                <h6>$150/day</h6>
+                <button class="buy-1">RENT</button>
+            </div>
+            <div class="tractor">
+                <img src="sprayer4-rent-removebg-preview.png" alt="spray">
+                <p>To control insectc,mites,fungous and bacterial diseases of plants</p>
+                <h6>$200/day</h6>
+                <button class="buy-1">RENT</button>
+            </div>
+        </div>
+        </div>
+                             <!-- combine harvest -->
+        <div>
+            <h3 class="harvest" style="text-align: center;">COMBINE HARVESTERS For Rent</h3>
+            <div class="tractor-rent">
+            <div class="tractor">
+                <img src="harvester-rent1-removebg-preview.png" alt="harvest">
+                <p>It is a machine which cuts and offten collect crops such as wheat maize or vegetables </p>
+                <h6>$3000/h</h6>
+                <button class="buy-1">RENT</button>
+            </div>
+
+            <div class="tractor">
+                <img src="harvester-rent2-removebg-preview.png" alt="harvest">
+                <p>It is a machine which cuts and offten collect crops such as wheat maize or vegetables </p>
+                <h6>$2500/h</h6>
+                <button class="buy-1">RENT</button>
+            </div>
+
+            <div class="tractor">
+                <img src="harvester-rent3-removebg-preview.png" alt="harvest">
+                <p>It is a machine which cuts and offten collect crops such as wheat maize or vegetables </p>
+                <h6>$3000/h</h6>
+                <button class="buy-1">RENT</button>
+            </div>
+            
+            <div class="tractor">
+                <img src="harvester-rent4.webp" alt="harvest">
+                <p>It is a machine which cuts and offten collect crops such as wheat maize or vegetables </p>
+                <h6>$3000/h</h6>
+                <button class="buy-1">RENT</button>
+            </div>
+            </div>
+            </div>
+
+                                    <!-- plough -->
+              <div>
+                <h3 class="plo" style="text-align: center;">PLOUGH For Rent</h3>
+                <div class="tractor-rent">
+                <div class="tractor">
+                    <img src="plough-rent1-removebg-preview.png" alt="plough">
+                    <p>Used to turn and breakup soil,to bury crop residues,and to help control weeds</p>
+                    <h6>$800/h</h6>
+                    <button class="buy-1">RENT</button>
+                </div>
+                <div class="tractor">
+                    <img src="plough-rent3-removebg-preview.png" alt="plough">
+                    <p>Used to turn and breakup soil,to bury crop residues,and to help control weeds</p>
+                    <h6>$850/h</h6>
+                    <button class="buy-1">RENT</button>
+                </div>
+                <div class="tractor">
+                    <img src="plough-rent2-removebg-preview.png" alt="plough">
+                    <p>Used to turn and breakup soil,to bury crop residues,and to help control weeds</p>
+                    <h6>$900/h</h6>
+                    <button class="buy-1">RENT</button>
+                </div>
+                <div class="tractor">
+                    <img src="plough-rent4-removebg-preview.png" alt="plough">
+                    <p>Used to turn and breakup soil,to bury crop residues,and to help control weeds</p>
+                    <h6>$950/h</h6>
+                    <button class="buy-1">RENT</button>
+                </div>
+                </div>
+            </div>
+    </div>
+                                        <!-- frtilizers -->
+    <div>
+    <h2 class="equip">Required FERTILIZERS at the best Price</h2>
+                                                             <!-- organic-->
+     <div>
+    <h3 style="text-align: center;">ORGANIC Fertilizers</h3>
+     <div class="tractor-rent">
+    <div class="tractor" >
+    <img src="organic-rent1-removebg-preview.png" alt="tracktor">
+     <p>Fertilizers improves the water holding capacity of the plants and incease root depth </p> 
+     <h6>$250.0</h6>
+    <button class="buy-1">Buy Now</button>
+    </div>
+                                    
+                                            <div class="tractor">
+                                                <img src="organic-rent2.webp" alt="tracktor">
+                                                <p>Fertilizers improves the water holding capacity of the plants and incease root depth </p>
+                                                <h6>$349.0</h6>
+                                                <button class="buy-1">Buy Now</button>
+                                            </div>
+                                    
+                                            <div class="tractor">
+                                                <img src="organic-rent44.webp" alt="tracktor">
+                                                <p>Fertilizers improves the water holding capacity of the plants and incease root depth </p>
+                                                <h6>$149.0</h6>
+                                                <button class="buy-1">Buy Now</button>
+                                            </div>
+                                    
+                                            <div class="tractor">
+                                                <img src="organic-rent3-removebg-preview.png" alt="tracktor">
+                                                <p>Fertilizers improves the water holding capacity of the plants and incease root depth </p>
+                                                <h6>$200.0</h6>
+                                                <button class="buy-1">Buy Now</button>
+                                            </div>
+                                        </div>
+                                            </div>
+                                                                   <!-- chemical-->
+                                            <div>
+                                                <h3 class="spray" style="text-align: center;">CHEMICAL Fertilizers</h3>
+                                                <div class="tractor-rent">
+                                    
+                                                <div class="tractor">
+                                                    <img src="chemical-rent.webp" alt="spray">
+                                                    <p>Fertilizers are substances that are applied to soils or directly to plants in order to give nutrients</p>
+                                                    <h6>$270.0</h6>
+                                                    <button class="buy-1">Buy Now</button>
+                                                </div>
+                                                <div class="tractor">
+                                                    <img src="chemical-rent2.webp" alt="spray">
+                                                    <p>Fertilizers are substances that are applied to soils or directly to plants in order to give nutrients</p>
+                                                    <h6>$660.0</h6>
+                                                    <button class="buy-1">Buy Now</button>
+                                                </div>
+                                                <div class="tractor">
+                                                    <img src="chemical-rent3.webp" alt="spray">
+                                                    <p>Fertilizers are substances that are applied to soils or directly to plants in order to give nutrients</p>
+                                                    <h6>$249.0</h6>
+                                                    <button class="buy-1">Buy Now</button>
+                                                </div>
+                                                <div class="tractor">
+                                                    <img src="chemical-rent4.webp" alt="spray">
+                                                    <p>Fertilizers are substances that are applied to soils or directly to plants in order to give nutrients</p>
+                                                    <h6>$185.0</h6>
+                                                    <button class="buy-1">Buy Now</button>
+                                                </div>
+                                            </div>
+                                            </div>
+                                                                 <!-- micro-nutrient-->
+                                            <div>
+                                                <h3 class="harvest" style="text-align: center;">MICRO-NUTRIENT Fertilizers</h3>
+                                                <div class="tractor-rent">
+                                                <div class="tractor">
+                                                    <img src="micron-rent1.jpg" alt="harvest">
+                                                    <p>They are specially designed to provide plants with the broad spectrum of essential nutrients</p>
+                                                    <h6>$275.0</h6>
+                                                    <button class="buy-1">Buy Now</button>
+                                                </div>
+                                    
+                                                <div class="tractor">
+                                                    <img src="micron-rent3.avif" alt="harvest">
+                                                    <p>They are specially designed to provide plants with the broad spectrum of essential nutrients</p>
+                                                    <h6>$280.0</h6>
+                                                    <button class="buy-1">Buy Now</button>
+                                                </div>
+                                    
+                                                <div class="tractor">
+                                                    <img src="micron-rent4.jpg" alt="harvest">
+                                                    <p>They are specially designed to provide plants with the broad spectrum of essential nutrients</p>
+                                                    <h6>$456/kg</h6>
+                                                    <button class="buy-1">Buy Now</button>
+                                                </div>
+                                                
+                                                <div class="tractor">
+                                                    <img src="micron-rent2.jpg" alt="harvest">
+                                                    <p>They are specially designed to provide plants with the broad spectrum of essential nutrients</p>
+                                                    <h6>$175.0</h6>
+                                                    <button class="buy-1">Buy Now</button>
+                                                </div>
+                                                </div>
+                                                </div>
+                                    
+                                                                        <!-- special-blends-->
+                                                  <div>
+                                                    <h3 class="plo" style="text-align: center;">Special-Blends for Special crops</h3>
+                                                    <div class="tractor-rent">
+                                                    <div class="tractor">
+                                                        <img src="special-rent1.jpg" alt="plough">
+                                                        <p>Fertilizers are created for specific type of plants</p>
+                                                        <h6>$277.0</h6>
+                                                        <button class="buy-1">Buy Now</button>
+                                                    </div>
+                                                    <div class="tractor">
+                                                        <img src="special-rent2.jpg" alt="plough">
+                                                        <p>Fertilizers are created for specific type of plants</p>
+                                                        <h6>$150.0</h6>
+                                                        <button class="buy-1">Buy Now</button>
+                                                    </div>
+                                                    <div class="tractor">
+                                                        <img src="special-rent3.webp" alt="plough">
+                                                        <p>Fertilizers are created for specific type of plants</p>
+                                                        <h6>$149.0</h6>
+                                                        <button class="buy-1">Buy Now</button>
+                                                    </div>
+                                                    <div class="tractor">
+                                                        <img src="special-rent4.webp" alt="plough">
+                                                        <p>Fertilizers are created for specific type of plants</p>
+                                                        <h6>$518.0</h6>
+                                                        <button class="buy-1">Buy Now</button>
+                                                    </div>
+                                                    </div>
+                                                </div>
+                                        </div>
+                                        <!-- footer -->
+         <div id="contactus">
+            <div class="footer">
+                     
+                <p>Email-id: farmerhub@gmail.com</p>
+                <p>Phone: 9874478589</p>
+                <div class="social-icons">
+                    <a href="facebook1.png" >facebook</a>
+                    <a href="twitter.png" >twitter</a>
+                    <a href="intagram.png" >instagram</a>
+                    <a href="youtube.png" >youtube</a>
+                     
+                </div>
+            </div>
+          </div>
+</body>
+</html>
